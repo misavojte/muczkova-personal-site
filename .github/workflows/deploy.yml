@@ -39,7 +39,7 @@ jobs:
 
       - name: Clone and Build amulet-app
         run: |
-          git clone https://github.com/your-username/amulet-app.git amulet-app
+          git clone https://github.com/misavojte/amulet-app.git amulet-app
           cd amulet-app
           npm install
           npm run build
