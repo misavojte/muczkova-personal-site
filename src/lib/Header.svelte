@@ -1,15 +1,12 @@
 <script lang="ts">
-	import LayoutPaddingDiv from "./LayoutPaddingDiv.svelte";
+	import HeaderNavbar from "./HeaderNavbar.svelte";
+
 
 
 </script>
 
 <!-- BG gradient from top to bottom -->
-<header class="text-white bg-gradient-to-b from-neutral-900 to-neutral-700">
-    <div class="relative">
-    <LayoutPaddingDiv>
-        <h1 class="text-3xl font-bold">Header</h1>
-    </LayoutPaddingDiv>
-    </div>
-  <slot></slot>
+<header class="text-white bg-gradient-to-b from-neutral-950 to-neutral-800">
+    <HeaderNavbar />
+    <slot></slot>
 </header>

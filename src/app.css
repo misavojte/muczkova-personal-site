@@ -1,3 +1,19 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
+
+@font-face {
+    font-family: 'Labrada';
+    src: url('/fonts/Labrada-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-optical-sizing: auto;
+  }
+  
+  @font-face {
+    font-family: 'Labrada';
+    src: url('/fonts/Labrada-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+    font-optical-sizing: auto;
+  }

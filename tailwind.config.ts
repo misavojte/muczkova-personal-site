@@ -5,7 +5,14 @@ export default {
 	content: ['./src/**/*.{html,js,svelte,ts}'],
 
 	theme: {
-		extend: {}
+		extend: {
+			fontFamily: {
+				sans: ['Labrada', 'serif'], // Set Labrada as the default font for `sans`
+			  },
+			  colors: {
+				primary: '#b19d60',
+			  },
+		},
 	},
 
 	plugins: [typography]
