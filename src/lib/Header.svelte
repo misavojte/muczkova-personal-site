@@ -1,12 +1,15 @@
 <script lang="ts">
 	import HeaderNavbar from "./HeaderNavbar.svelte";
+	import Container from "./Layout/Container.svelte";
 
 
 
 </script>
 
 <!-- BG gradient from top to bottom -->
-<header class="text-white bg-gradient-to-b from-neutral-950 to-neutral-800">
+<header class="text-white  bg-neutral-900 mb-20">
     <HeaderNavbar />
-    <slot></slot>
+    <Container>
+        <slot></slot>
+    </Container>
 </header>
