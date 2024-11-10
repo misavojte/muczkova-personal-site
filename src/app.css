@@ -17,3 +17,8 @@
     font-style: italic;
     font-optical-sizing: auto;
   }
+
+  ::selection {
+    background-color: #2d3748;
+    color: #f7fafc;
+  }
