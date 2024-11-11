@@ -1,10 +1,9 @@
-<script>
+<script lang="ts">
 	import Container from "./Layout/Container.svelte";
 	import SectionSubSection from "./Layout/SectionSubSection.svelte";
     import TitleSectionCatchphrase from "./Layout/TitleSectionCatchphrase.svelte";
     import TitleSectionFact from "./Layout/TitleSectionFact.svelte";
 	import TitleSectionSub from "./Layout/TitleSectionSub.svelte";
-
 </script>
 
 <Container>
@@ -16,7 +15,7 @@
             Looking into Cognitive Biases
         </TitleSectionCatchphrase>
         <p class="text-lg text-neutral-300">
-            I am a cognitive scientist with a background in psychology and neuroscience. I am interested in the cognitive processes underlying human behavior and decision-making. I am currently working as a research assistant at the University of Vienna.
+            I specialize in cognitive science, with a focus on cognitive biases and human decision-making processes. My research incorporates EEG and eye-tracking experiments to analyze how biases influence perception, particularly within contexts like superstition, intentionality, and the cognitive science of religion. My interdisciplinary background spans mythology, semiotics, and virtual reality, and I am skilled in utilizing advanced methods such as motion capture and electroencephalography.
         </p>
     </section>
     <section class="py-8 border-b border-primary">
