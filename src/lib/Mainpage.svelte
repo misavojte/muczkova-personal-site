@@ -38,7 +38,7 @@
             Cognitive sciences
         </TitleSectionSub>
         <p class="text-lg text-neutral-300">
-            Encephalograph (EEG), Eye-tracking, Cognitive bias
+            Electroencephalography (EEG), Eye-tracking, Cognitive Biases
         </p>
         </SectionSubSection>
         <SectionSubSection>

@@ -43,7 +43,7 @@ jobs:
           cd amulet-app
           npm install
           npm run build
-          mv build ../build/amulet-app  # Move amulet-app's build output to SvelteKit's build directory
+          mv build ../build/amulet  # Move amulet-app's build output to SvelteKit's build directory
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v2
