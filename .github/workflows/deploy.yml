@@ -18,11 +18,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v3
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
 
@@ -32,7 +32,7 @@ jobs:
           rm -rf package-lock.json
 
       - name: Install Dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build SvelteKit
         run: npm run build
@@ -43,12 +43,15 @@ jobs:
           cd amulet-app
           npm install
           npm run build
-          mv build ../build/amulet  # Move amulet-app's build output to SvelteKit's build directory
+          mv build ../build/amulet
 
-      - name: Upload artifact
+      - name: Verify build output
+        run: ls -la build
+
+      - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./build
+          path: build
 
   deploy:
     environment:
@@ -59,4 +62,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
