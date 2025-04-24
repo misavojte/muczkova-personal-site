@@ -1,0 +1,4 @@
+import{s as n,e as r,c as i,q as c,m,i as v,n as a,f as u}from"./scheduler.BUl0ssxu.js";import{S as h,i as k}from"./index.BonbC1rX.js";import{b as g}from"./paths.DG1cVINF.js";function p(o){let t,s=`<p class="svelte-ggwv7b">Aplikace je součástí výzkumu řešitelského týmu Mgr. Markéty Muczkové na
+    Univerzitě Palackého v Olomouci. Pokud máte jakékoliv dotazy, neváhejte nás
+    kontaktovat na
+    <a href="mailto:marketa.muczkova01@upol.cz" class="svelte-ggwv7b">marketa.muczkova01@upol.cz</a></p> <img width="1523" height="472" src="${g}/upol.png" alt="Logo Univerzity Palackého" class="svelte-ggwv7b"/>`;return{c(){t=r("footer"),t.innerHTML=s,this.h()},l(e){t=i(e,"FOOTER",{class:!0,"data-svelte-h":!0}),c(t)!=="svelte-1u6hn5s"&&(t.innerHTML=s),this.h()},h(){m(t,"class","svelte-ggwv7b")},m(e,l){v(e,t,l)},p:a,i:a,o:a,d(e){e&&u(t)}}}class _ extends h{constructor(t){super(),k(this,t,null,p,n,{})}}export{_ as F};
