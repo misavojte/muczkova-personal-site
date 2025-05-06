@@ -2,31 +2,31 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" href="/Coins/favicon.png" />
+		<link rel="icon" href="/idea/favicon.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		
-		<link rel="modulepreload" href="/Coins/_app/immutable/entry/start.BreXD9uk.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/chunks/entry.DEKpx5J3.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/chunks/scheduler.BUl0ssxu.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/chunks/paths.DG1cVINF.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/chunks/control.CYgJF_JY.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/entry/app.Cy8axtYj.js">
-		<link rel="modulepreload" href="/Coins/_app/immutable/chunks/index.BonbC1rX.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/entry/start.w6C0dI8N.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/chunks/entry.DHQebFUa.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/chunks/scheduler.CPEBcmC9.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/chunks/paths.DbGryJAj.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/chunks/control.CYgJF_JY.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/entry/app.DqCU1y5i.js">
+		<link rel="modulepreload" href="/idea/_app/immutable/chunks/index.DUPG91by.js">
 	</head>
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents">
 			<script>
 				{
-					__sveltekit_1om6h1v = {
-						base: "/Coins",
-						assets: "/Coins"
+					__sveltekit_yaw0c4 = {
+						base: "/idea",
+						assets: "/idea"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("/Coins/_app/immutable/entry/start.BreXD9uk.js"),
-						import("/Coins/_app/immutable/entry/app.Cy8axtYj.js")
+						import("/idea/_app/immutable/entry/start.w6C0dI8N.js"),
+						import("/idea/_app/immutable/entry/app.DqCU1y5i.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element);
 					});
